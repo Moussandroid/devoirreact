@@ -25,8 +25,9 @@ export default function App() {
             <Link to="/" className="text-xl font-bold text-emerald-500">CINE +</Link>
             <div className="flex gap-6">
               <Link to="/" className="hover:text-emerald-400">Accueil</Link>
-              <Link to="/catalogue" className="hover:text-emerald-400">Catalogue</Link>
-              <Link to="/contact" className="hover:text-emerald-400">Contact</Link>
+              <Link to="/films" className="hover:text-emerald-400">Film</Link>
+              <Link to="/ajouterfilm" className="hover:text-emerald-400">Ajouter</Link>
+              <Link to="/favoris" className="hover:text-emerald-400">Favoris</Link>
             </div>
           </div>
         </nav>
